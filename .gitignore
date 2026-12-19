@@ -1,0 +1,26 @@
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/*
+!data/README.md
+
+# Generated models
+*.joblib
+*.pkl
+
+# Environment variables
+.env
+
+# Academic submission documents
+repor
